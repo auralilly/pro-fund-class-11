@@ -1,0 +1,32 @@
+// STEP 1: Declare a new variable and intialize it as a new List collection of type string
+ 
+// STEP 2: Add the names of three different types of coffees in between the { } above.
+ 
+// STEP 3: Create a foreach loop to iterate through the above list, with each coffee in the list of coffees
+ 
+// STEP 4: Write each coffee on a line in the console
+Console.WriteLine();
+ 
+// STEP 5: Modify the list by adding some new coffees (with Add), and removing one (with Remove)
+ 
+Console.WriteLine();
+ 
+// STEP 6a: The List<T> collection allows the reference of elements by index - output your favourite coffee type
+ 
+// STEP 6b: Output the 2 new coffee elements to the console as well
+ 
+// STEP 7: Search a list - create a variable to contain the index of an element to be found in the list (and pick a coffee to look for with IndexOf())
+ 
+// STEP 8a: Create an if/else structure to capture whether index is -1 or not
+ 
+// STEP 8b: Output a message indicating that the list element was not found
+ 
+// STEP 8c: Output a message indicating the index of the found list elementConsole.WriteLine();
+ 
+// STEP 9: Sort a list - use the Sort() method to re-arrange the list elements in alphabetical order
+ 
+// STEP 10: Use a foreach loop again to output the newly sorted elements of the list collection
+ 
+// List<T> can be of other types, too...integers, arrays, etc.
+ 
+// This lesson based on the excellent tutorial at https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/arrays-and-collections
